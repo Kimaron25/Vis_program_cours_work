@@ -1,0 +1,38 @@
+[
+    {
+        "categoryId": 1,
+        "id": 1,
+        "name": "Каша",
+        "price": 50
+    },
+    {
+        "categoryId": 2,
+        "id": 2,
+        "name": "Суп",
+        "price": 70
+    },
+    {
+        "categoryId": 3,
+        "id": 3,
+        "name": "Булочка",
+        "price": 30
+    },
+    {
+        "categoryId": 2,
+        "id": 4,
+        "name": "Суши",
+        "price": 700
+    },
+    {
+        "categoryId": 1,
+        "id": 5,
+        "name": "Пицца",
+        "price": 100
+    },
+    {
+        "categoryId": 3,
+        "id": 6,
+        "name": "Компот",
+        "price": 70
+    }
+]
